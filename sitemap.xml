@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://www.example.com/de/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/" />
+</url>
+<url>
+<loc>https://www.example.com/en/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/" />
+</url>
+<url>
+<loc>https://www.example.com/de/kurse/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/kurse/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/courses/" />
+</url>
+<url>
+<loc>https://www.example.com/en/courses/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/kurse/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/courses/" />
+</url>
+<url>
+<loc>https://www.example.com/de/einstufungstest/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/einstufungstest/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/placement-test/" />
+</url>
+<url>
+<loc>https://www.example.com/en/placement-test/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/einstufungstest/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/placement-test/" />
+</url>
+<url>
+<loc>https://www.example.com/de/spickzettel/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/spickzettel/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/cheat-sheet/" />
+</url>
+<url>
+<loc>https://www.example.com/en/cheat-sheet/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/spickzettel/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/cheat-sheet/" />
+</url>
+<url>
+<loc>https://www.example.com/de/lehrer/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/lehrer/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/teachers/" />
+</url>
+<url>
+<loc>https://www.example.com/en/teachers/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/lehrer/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/teachers/" />
+</url>
+<url>
+<loc>https://www.example.com/de/faq/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/faq/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/faq/" />
+</url>
+<url>
+<loc>https://www.example.com/en/faq/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/faq/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/faq/" />
+</url>
+<url>
+<loc>https://www.example.com/de/umzug-nach-spanien/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/umzug-nach-spanien/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/moving-to-spain/" />
+</url>
+<url>
+<loc>https://www.example.com/en/moving-to-spain/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/umzug-nach-spanien/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/moving-to-spain/" />
+</url>
+<url>
+<loc>https://www.example.com/de/expats-in-spanien/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/expats-in-spanien/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/expats-in-spain/" />
+</url>
+<url>
+<loc>https://www.example.com/en/expats-in-spain/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/expats-in-spanien/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/expats-in-spain/" />
+</url>
+<url>
+<loc>https://www.example.com/de/erasmus/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/erasmus/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/erasmus/" />
+</url>
+<url>
+<loc>https://www.example.com/en/erasmus/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/erasmus/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/erasmus/" />
+</url>
+<url>
+<loc>https://www.example.com/de/impressum/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/impressum/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/imprint/" />
+</url>
+<url>
+<loc>https://www.example.com/en/imprint/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/impressum/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/imprint/" />
+</url>
+<url>
+<loc>https://www.example.com/de/datenschutz/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/datenschutz/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy/" />
+</url>
+<url>
+<loc>https://www.example.com/en/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/datenschutz/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy/" />
+</url>
+<url>
+<loc>https://www.example.com/de/agb/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/agb/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/terms/" />
+</url>
+<url>
+<loc>https://www.example.com/en/terms/</loc>
+<xhtml:link rel="alternate" hreflang="de" href="https://www.example.com/de/agb/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/terms/" />
+</url>
+</urlset>

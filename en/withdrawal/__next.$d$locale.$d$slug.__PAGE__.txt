@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[31028,["/aqui-preview/_next/static/chunks/5f6732c22326509f.js","/aqui-preview/_next/static/chunks/deab7c58b2c84325.js","/aqui-preview/_next/static/chunks/3f36933a234820f2.js"],"ContractRequestForm"]
+3:I[97367,["/aqui-preview/_next/static/chunks/ff1a16fafef87110.js","/aqui-preview/_next/static/chunks/7340adf74ff47ec0.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"RaUExfZcja54CAR1KpZj-","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"container-page max-w-3xl pb-20 pt-10 md:pt-16","children":[["$","p",null,{"className":"eyebrow","children":"Withdrawal"}],["$","h1",null,{"className":"h1 mt-4","children":"Withdraw from contract"}],["$","p",null,{"className":"lead mb-8 mt-5","children":"Within 14 days of booking you can withdraw from your contract without giving a reason. You can do that here online, no login needed."}],["$","$L2",null,{"kind":"withdraw"}]]}],[["$","script","script-0",{"src":"/aqui-preview/_next/static/chunks/3f36933a234820f2.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
